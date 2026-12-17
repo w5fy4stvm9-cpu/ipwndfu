@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [axi0mX](https://github.com/axi0mX) project's [ipwndfu](https://github.com/axi0mX/ipwndfu). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
 ![](repo/ipwndfu.png)
 # Open-source jailbreaking tool for many iOS devices
 
